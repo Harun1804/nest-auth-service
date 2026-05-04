@@ -1,3 +1,4 @@
+// AuthModule – bundles Passport, JWT (async config), AuthController, AuthService, and JwtStrategy.
 import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { JwtModule } from '@nestjs/jwt';

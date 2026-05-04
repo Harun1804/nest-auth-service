@@ -1,3 +1,4 @@
+// JwtStrategy – Passport strategy that validates Bearer tokens and attaches { userId, email } to req.user.
 import { Injectable } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { PassportStrategy } from '@nestjs/passport';

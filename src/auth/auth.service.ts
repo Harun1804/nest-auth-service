@@ -1,3 +1,4 @@
+// AuthService – handles user registration (bcrypt hashing) and login (password verify + JWT sign).
 import {
   ConflictException,
   Injectable,

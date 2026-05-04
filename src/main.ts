@@ -1,3 +1,4 @@
+// Entry point – bootstraps the NestJS application and registers the global ValidationPipe.
 import { NestFactory } from '@nestjs/core';
 import { ValidationPipe } from '@nestjs/common';
 import { AppModule } from './app.module';

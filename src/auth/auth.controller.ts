@@ -1,3 +1,4 @@
+// AuthController – exposes POST /auth/register, POST /auth/login, and GET /auth/me (JWT-protected).
 import {
   Body,
   Controller,

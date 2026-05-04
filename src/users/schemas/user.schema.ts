@@ -1,3 +1,4 @@
+// User schema – Mongoose model with unique email and hashed password fields.
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument } from 'mongoose';
 
